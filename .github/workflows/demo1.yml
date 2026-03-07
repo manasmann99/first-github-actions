@@ -16,4 +16,4 @@ jobs:
       - name: Test code
         run: npm run test
       - name: Deploy Project
-        run: echo "Deploying...."
+        run: echo "Deploying......"
