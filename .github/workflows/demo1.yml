@@ -10,7 +10,7 @@ jobs:
       - name: Output event data
         run: echo "${{   toJSON(github.event) }}"
       - name: Get code
-        actions: github/checkout@v3
+        uses: actions/checkout@v3
       - name: install dependencies
         run: npm ci
       - name: Test code
