@@ -15,7 +15,5 @@ jobs:
         run: npm ci
       - name: Test code
         run: npm run test
-      - name: Build code
-        run: npm run Build
       - name: Deploy Project
         run: echo "Deploying...."
